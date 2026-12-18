@@ -1,7 +1,7 @@
 # Tremor
 This is a tremor model repository for a PD tremor project.
 
-To reproduce results in the Sadeghi et al. 2024: simulations need to be performed on **Windows 64**.
+To reproduce results in the Sadeghi et al. 2024: simulations need to be performed on **Windows 64**. For simulations, please run model.py file.
 
 To get the healthy configuration the parameters are: DA=0.9 (line 557), weight TRN-VLa = 0.02 (line 690), weight TRN-VLp = 0.02 (line 700), weight TRN-TRN = 0.02 (line 710).
 
